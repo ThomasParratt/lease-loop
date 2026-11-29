@@ -404,6 +404,10 @@ describe('POST /api/applications/[id]/decision', () => {
         expect(refused.body.error?.details).toMatchObject({ code: 'signatory_required' });
       }
     }
+    // The last attempt left no session, so "today" would be the real day and the link (sent on
+    // TODAY, 14 days) would expire once the calendar passes it. The link ignores the actor
+    // (D46); the session only puts the demo clock back on TODAY.
+    await actAs('admin');
     const { token } = await holder.db.signatureRequest.findFirstOrThrow({
       where: { application_id: id },
     });
