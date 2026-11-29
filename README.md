@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.svg" alt="Lease Loop logo" width="96">
+</p>
+
 # Lease Loop · Northfina × Hive Helsinki hackathon
 
 Starter repo for the **Lease Loop** challenge, 5–6 November 2026 at Hive Helsinki. Teams of 3 build a circular-economy leasing app: one e-bike, laptop or tractor, three lives.
